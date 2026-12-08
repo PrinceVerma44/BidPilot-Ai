@@ -1,0 +1,27 @@
+# Environment Variables
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Build outputs
+frontend/dist/
+frontend/.vite/
+backend/uploads/
+*.pdf
+*.xlsx
+!backend/tests/fixtures/*.pdf
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
